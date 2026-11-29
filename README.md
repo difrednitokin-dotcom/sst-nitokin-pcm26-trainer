@@ -1,8 +1,8 @@
 # SST Ξ NITOKIN — PCM 26 Trainer & Career Editor
 
-**Public Beta v0.9.3 · Windows 10/11 x64 · Single-player only**
+**Public Beta v0.9.4 · Windows 10/11 x64 · Single-player only**
 
-[![Version](https://img.shields.io/badge/Version-v0.9.3_Beta-3b82f6)](../../releases)
+[![Version](https://img.shields.io/badge/Version-v0.9.4_Beta-3b82f6)](../../releases)
 ![Platform](https://img.shields.io/badge/Windows-x64-64748b)
 ![Languages](https://img.shields.io/badge/Languages-13-3b82f6)
 
@@ -10,9 +10,21 @@
 
 Independent companion tool for Pro Cycling Manager 26 with live race energy controls, career condition management and an offline CDB save editor.
 
+## v0.9.5 Multi-Version Preview — Patch 8
+
+A new compatibility profile for **1.12.0.706 (Build 26869579)** has been prepared; the previous profile and v0.9.4 team-career features are retained. The profile can also recognize identical code/layout despite metadata changes. Unknown changed code remains read-only. The new build has passed static adaptation checks, but in-game testing and Windows packaging are still pending.
+
+**Download status:** v0.9.5 is not yet available as a Windows executable in Releases. The currently published asset belongs to tag v0.9.4 and does not support Patch 8.
+
+### Обновление v0.9.5
+
+Подготовлена поддержка Patch 8 (1.12.0.706 / 26869579), сохранён прежний профиль и функции командной карьеры v0.9.4. Неизвестный изменённый код допускает диагностику без записи. Статическая адаптация не заменяет проверку в игре; Windows EXE ещё не собран и не опубликован. Для Patch 8 дождитесь отдельного Preview-релиза.
+
+[Changelog / История изменений](CHANGELOG.md)
+
 ## Download
 
-Open [Releases](../../releases) and select the beta release. Download **PCM26_Trainer.exe** from Assets when published. Python, Node.js and Cheat Engine are not required by the packaged EXE. Microsoft Edge WebView2 Runtime is required; the app checks for it at startup and offers the official Microsoft download page if missing.
+Open [Releases](../../releases) and select the beta release. Download **PCM26_Trainer.exe** from Assets from the v0.9.4 release. Python, Node.js and Cheat Engine are not required by the packaged EXE. Microsoft Edge WebView2 Runtime is required; the app checks for it at startup and offers the official Microsoft download page if missing.
 
 ## Features
 
@@ -67,7 +79,7 @@ Russian, English, Ukrainian, German, Spanish, Italian, Polish, Danish, Norwegian
 
 ### Запуск
 
-1. Скачайте **PCM26_Trainer.exe** из [Releases](../../releases) после публикации файла.
+1. Скачайте **PCM26_Trainer.exe** из [Releases](../../releases) из релиза v0.9.4.
 2. Запустите трейнер и игру в одиночном режиме.
 3. Дождитесь проверки совместимости, выберите режим и включите нужные функции.
 4. При необходимости подтвердите гонщика или состав команды. Для командной карьеры требуется актуальный CDB для определения состава.
@@ -77,10 +89,10 @@ Russian, English, Ukrainian, German, Spanish, Italian, Polish, Danish, Norwegian
 
 ## File verification / Проверка файла
 
-SHA-256 of the supplied Windows x64 executable (19,975,024 bytes):
+SHA-256 of the supplied Windows x64 executable (19,985,284 bytes):
 
 ```text
-26e2d59e0f7477681eebe0204654ca88cf74f87e03b3001ee19ba0a53ae60398
+695bc119e4bf2fdbb561e94355bf85865aba2af8eaa366a2b2fcd9b964190e50
 ```
 
 ```powershell
