@@ -115,6 +115,6 @@ Use [Issues](../../issues) to report problems. Include trainer version, game bui
 
 ## Related projects / Другие проекты
 
-[PCM 26 Russian Localization](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian) · [Race Modifier](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-race-modifier) · [Russian Flag Fix](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-flag-fix) · [PCM Hub](https://difrednitokin-dotcom.github.io/nitokin-pcm26/)
+[PCM 26 Russian Localization](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian) · [Race Modifier](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-race-modifier) · [Russian Flag Fix](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-flag-fix) · [PCM Hub](https://nitokin-pcm26.pages.dev/)
 
 Unofficial project by SST Ξ NITOKIN; not affiliated with Cyanide Studio or NACON.
