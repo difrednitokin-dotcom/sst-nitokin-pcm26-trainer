@@ -10,6 +10,12 @@
 
 Independent companion tool for Pro Cycling Manager 26 with live race energy controls, career condition management and an offline CDB save editor.
 
+## v0.9.8 Liquid Glass — in preparation / готовится
+
+The new source snapshot includes the Liquid Glass interface, a yellow-stripes application icon, updated team-career and CDB editor layouts, and compact controls. Existing game logic is retained. The Windows build and in-game validation of this interface are still pending; the downloadable executable below remains the previously published beta. No v0.9.8 executable is available in Releases yet.
+
+Новый дизайн Liquid Glass, фирменная иконка из двух жёлтых полос, компактные элементы интерфейса и обновлённое оформление командной карьеры и CDB. Игровое ядро сохранено. Исходники подготовлены к публикации; сборка Windows и проверка нового интерфейса в игре ещё не завершены. Ссылки на ранее опубликованный EXE пока не меняются.
+
 ## v0.9.5 Multi-Version Preview — Patch 8
 
 A new compatibility profile for **1.12.0.706 (Build 26869579)** has been prepared; the previous profile and v0.9.4 team-career features are retained. The profile can also recognize identical code/layout despite metadata changes. Unknown changed code remains read-only. The new build has passed static adaptation checks, but in-game testing and Windows packaging are still pending.
