@@ -1,0 +1,7 @@
+CDB Workspace Preview v0.9.7 — verified in development environment
+
+PASS: 18 existing standalone Python regression scripts (test_cdb_expansion, test_cdb_preview, test_compact, test_desktop, test_career_auto, test_career_name, test_morale85, test_roster94, test_runtime_check, test_savefinder, test_settings_ttt, test_system09, test_system091, test_team, test_team_career, test_windowfit, test_trainer, test_compat95).
+PASS: test_cdb_batch.py — multi-rider, team/global fields, staff, paired contract dates, preview, backup/restore safety, bad operation abort, source identity, source changed, no overwrite, reopening, recovery row shift, healthy skipped, creation in same batch (synthetic databases).
+PASS: test_cdb_draft.cjs — grouping/independence, team shared field, contract aggregation, injury exclusivity, staff, undo, counts.
+PASS: TypeScript transpile syntax validation, 22 .ts/.tsx source files, zero diagnostics.
+NOT RUN: full npm lint/Vite build (dependencies unavailable; npm offline cache miss and network install timeout), Windows PyInstaller EXE, actual Windows GUI, live game testing with real career saves/DLLs. Original existing game compatibility preview unchanged.

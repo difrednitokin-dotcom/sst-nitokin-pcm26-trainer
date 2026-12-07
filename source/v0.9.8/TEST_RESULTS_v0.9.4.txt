@@ -1,0 +1,25 @@
+--- test_team_career.py
+TEAM CAREER PASS: live profile IDs, individual masks, rival exclusion in confirmed CDB, wrong mode/owner, file change, race transition, no implicit writes, backend API (mock).
+--- test_roster94.py
+ROSTER 0.9.4 PASS: main and linked U23 only, independent career keys, persistent settings, no automatic writes after restart (synthetic CDB).
+--- test_morale85.py
+MORALE PASS: opt-in per rider; active negative only, positive/inactive/delayed/unselected/rival preserved; newly revealed event, stop, stale save, wrong mode, bad signature.
+--- test_career_auto.py
+CAREER AUTO PASS: menu without race, own profile type, exact ID and owner, ambiguity, mode, map integrity, no implicit writes, stale confirmation, career unload (mock).
+--- test_cdb_expansion.py
+CDB EXPANSION PASS: variable-length Unicode, typed fields, contract dates, bounded transfer, coach isolation, exact preview, backup hash, history, restore copy, refusal of overwrite.
+--- test_team.py
+TEAM CDB PASS: selected rider edits only, original preserved, foreign team rejected.
+TEAM PASS: 2 modes × 3 race types, own team list, independent masks, opponent isolation, stale server ID, team change, unknown manager, explicit confirmation, no cross-mode writes (mock).
+--- test_desktop.py
+DESKTOP PASS: settings, CDB fields and safe copy, picker, validation, matching confirmation and rider-change isolation (mock).
+--- test_settings_ttt.py
+TTT settings PASS: independent masks, language persistence and TTT-to-ITT stage isolation.
+--- test_system09.py
+SYSTEM PASS: 13 languages, persisted window settings, mocked tray/topmost, monitor clamping, compatibility classification, translation placeholders.
+--- test_system091.py
+SYSTEM 0.9.1 PASS: asynchronous native topmost flags, error handling, unknown DLL matching/mismatching signature diagnostics, no live writer, handle closed.
+--- test_runtime_check.py
+PASS: registry views, missing/invalid values, all 13 languages, installed/decline/accept/browser-failure paths.
+--- test_savefinder.py
+SAVE DISCOVERY PASS: nested profiles, deduplication, newest-first, multi-profile, backups, limit, empty fallback, manual selection, read-only.

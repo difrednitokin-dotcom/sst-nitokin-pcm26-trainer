@@ -1,0 +1,80 @@
+test_career84.py | PASS
+LIVE READ-ONLY PASS: signed morale events, inactive/delayed exclusion, mode/signature/ID guards, day-form range, no writes.
+
+test_career_auto.py | PASS
+CAREER AUTO PASS: menu without race, own profile type, exact ID and owner, ambiguity, mode, map integrity, no implicit writes, stale confirmation, career unload (mock).
+
+test_career_name.py | PASS
+CAREER NAME PASS: read-only CDB, own ID, conflicting names, corrupt file, live priority, context change, asynchronous stale result, disconnect.
+
+test_cdb_batch.py | PASS
+BATCH PASS: two riders, staff, contract pair, shared preview, original backup, invalid operation rollback, source identity, stale source, no overwrite, reopening copy.
+
+test_cdb_expansion.py | PASS
+CDB EXPANSION PASS: variable-length Unicode, typed fields, contract dates, bounded transfer, coach isolation, exact preview, backup hash, history, restore copy, refusal of overwrite.
+
+test_cdb_preview.py | PASS
+CDB PREVIEW/OWNER PASS: counts, size, invalid file, cache refresh, independent editor, correct own team (not first row), ambiguous profiles, unassigned rider.
+
+test_compact.py | PASS
+COMPACT PASS: DPI, screen edges, compact/full height, bridge forwarding, game state unchanged.
+
+test_compat95.py | PASS
+PATCH8 PASS: 6 team race models, career target writes, opponent isolation, bad signature rejection. Runtime not tested.
+
+test_desktop.py | PASS
+DESKTOP PASS: settings, CDB fields and safe copy, picker, validation, matching confirmation and rider-change isolation (mock).
+
+test_morale85.py | PASS
+MORALE PASS: opt-in per rider; active negative only, positive/inactive/delayed/unselected/rival preserved; newly revealed event, stop, stale save, wrong mode, bad signature.
+
+test_real_career.py | SKIPPED (no real CDB supplied)
+REAL CAREER: skipped; pass a local career.cdb path
+
+test_recovery86.py | PASS
+
+test_roster94.py | PASS
+ROSTER 0.9.4 PASS: main and linked U23 only, independent career keys, persistent settings, no automatic writes after restart (synthetic CDB).
+
+test_runtime_check.py | PASS
+PASS: registry views, missing/invalid values, all 13 languages, installed/decline/accept/browser-failure paths.
+
+test_savefinder.py | PASS
+SAVE DISCOVERY PASS: nested profiles, deduplication, newest-first, multi-profile, backups, limit, empty fallback, manual selection, read-only.
+
+test_settings_ttt.py | PASS
+TTT settings PASS: independent masks, language persistence and TTT-to-ITT stage isolation.
+
+test_system09.py | PASS
+SYSTEM PASS: 13 languages, persisted window settings, mocked tray/topmost, monitor clamping, compatibility classification, translation placeholders.
+
+test_system091.py | PASS
+SYSTEM 0.9.1 PASS: asynchronous native topmost flags, error handling, unknown DLL matching/mismatching signature diagnostics, no live writer, handle closed.
+
+test_team.py | PASS
+TEAM CDB PASS: selected rider edits only, original preserved, foreign team rejected.
+TEAM PASS: 2 modes × 3 race types, own team list, independent masks, opponent isolation, stale server ID, team change, unknown manager, explicit confirmation, no cross-mode writes (mock).
+
+test_team_career.py | PASS
+TEAM CAREER PASS: live profile IDs, individual masks, rival exclusion in confirmed CDB, wrong mode/owner, file change, race transition, no implicit writes, backend API (mock).
+
+test_trainer.py | PASS
+SELFTEST PASS: signatures, pointer resolver, per-rider cap restoration, invalid-type rejection (mock only).
+SESSIONTEST PASS: waiting, stable race, confirmation, race transition, same rider, different rider, process reset.
+CDBTEST PASS: numeric editing, text preservation, row isolation, CDB round-trip, original preservation, overwrite/corrupt-file rejection (synthetic fixture).
+TTTTEST PASS: distinct stride and vtable, physics type 2, individual energy writes (mock).
+ITTTEST PASS: physics type 1, rejection of 0/2/99 and wrong physiology, nonzero index, independent fields, mismatched ID, absent participant, invalid TTT layout rejection (mock only).
+LIVETEST PASS: independent energy, exact-ID tree resolution, form/fatigue writes, rejection of stale pointer and unknown ID (mock only).
+
+test_windowfit.py | PASS
+WINDOW FIT PASS: shrink/grow, work area cap, position, secondary monitor, DPI and invalid dimensions.
+
+
+Additional verification:
+21 Python scripts PASS; 1 skipped (real career).
+Node CDB draft and energy labels: PASS.
+24 TS/TSX syntax transpilation: PASS (not typecheck).
+Tailwind CSS compile: PASS (local Tailwind 4.1.10).
+42 Python files byte-identical to original. API/run literal calls unchanged.
+ICO: exact Flag Fix resource, 9 sizes.
+Full npm build and Windows EXE not produced; WebView2 runtime/visual test not run.

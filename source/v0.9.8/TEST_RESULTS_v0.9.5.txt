@@ -1,0 +1,9 @@
+Actual checks performed in Linux:
+- 43/43 guards for each of the four original/patched reference DLLs (legacy and Patch 8), PE section RVA mapping.
+- 13 RTTI vtables uniquely identified by type descriptor and complete object locator; root RVA mapped separately.
+- Synthetic 6 team-race mode models + team-career arbitrary target writes, opponent exclusion, wrong vtable and corrupted guard refusal: PASS.
+- PE metadata change with identical mapped layout accepted; change of executable section rejected: PASS.
+- Legacy regression scripts for career, team, roster, morale, system compatibility, CDB, save finder and runtime: PASS (see older test documentation for specific cases).
+- Real supplied earlier ProCyclist CDB copy operations and staff editor: PASS; actual game load and fresh build CDB not tested.
+- Python compile and TS/TSX transpile syntax checks of changed files: PASS.
+- Windows EXE packaging, full TypeScript typecheck and actual Patch 8 gameplay: NOT RUN.

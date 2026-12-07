@@ -1,0 +1,39 @@
+PCM26 v0.8.6 — actual Linux test output
+=== test_career84.py
+LIVE READ-ONLY PASS: signed morale events, inactive/delayed exclusion, mode/signature/ID guards, day-form range, no writes.
+REAL STAFF PASS: three roles, salary and talent edits, cross-team and range refusal, original unchanged. Team mode simulated.
+=== test_career_auto.py
+CAREER AUTO PASS: menu without race, own profile type, exact ID and owner, ambiguity, mode, map integrity, no implicit writes, stale confirmation, career unload (mock).
+=== test_career_name.py
+CAREER NAME PASS: read-only CDB, own ID, conflicting names, corrupt file, live priority, context change, asynchronous stale result, disconnect.
+=== test_cdb_expansion.py
+CDB EXPANSION PASS: variable-length Unicode, typed fields, contract dates, bounded transfer, coach isolation, exact preview, backup hash, history, restore copy, refusal of overwrite.
+=== test_cdb_preview.py
+CDB PREVIEW/OWNER PASS: counts, size, invalid file, cache refresh, independent editor, correct own team (not first row), ambiguous profiles, unassigned rider.
+=== test_desktop.py
+DESKTOP PASS: settings, CDB fields and safe copy, picker, validation, matching confirmation and rider-change isolation (mock).
+=== test_morale85.py
+MORALE PASS: opt-in per rider; active negative only, positive/inactive/delayed/unselected/rival preserved; newly revealed event, stop, stale save, wrong mode, bad signature.
+=== test_real_career.py
+REAL CAREER PASS: 145 tables, 8604 -> 8605 riders, 88 team records; new ID 11158, five linked rows, original cells unchanged, bit isolation, skill tree, name sync, backup/restore and overwrite refusal. Game load not tested.
+=== test_recovery86.py
+REAL RECOVERY PASS: 62 eligible off-race riders, 10 racing injured; both editor modes, preview, unrelated cells and pools unchanged, invalid requests rejected, backup restores byte-exact source.
+=== test_savefinder.py
+SAVE DISCOVERY PASS: nested profiles, deduplication, newest-first, multi-profile, backups, limit, empty fallback, manual selection, read-only.
+=== test_settings_ttt.py
+TTT settings PASS: independent masks, language persistence and TTT-to-ITT stage isolation.
+=== test_team.py
+TEAM CDB PASS: selected rider edits only, original preserved, foreign team rejected.
+TEAM PASS: 2 modes × 3 race types, own team list, independent masks, opponent isolation, stale server ID, team change, unknown manager, explicit confirmation, no cross-mode writes (mock).
+=== test_team_career.py
+TEAM CAREER PASS: live profile IDs, individual masks, rival exclusion in confirmed CDB, wrong mode/owner, file change, race transition, no implicit writes, backend API (mock).
+=== test_trainer.py
+SELFTEST PASS: signatures, pointer resolver, per-rider cap restoration, invalid-type rejection (mock only).
+SESSIONTEST PASS: waiting, stable race, confirmation, race transition, same rider, different rider, process reset.
+CDBTEST PASS: numeric editing, text preservation, row isolation, CDB round-trip, original preservation, overwrite/corrupt-file rejection (synthetic fixture).
+TTTTEST PASS: distinct stride and vtable, physics type 2, individual energy writes (mock).
+ITTTEST PASS: physics type 1, rejection of 0/2/99 and wrong physiology, nonzero index, independent fields, mismatched ID, absent participant, invalid TTT layout rejection (mock only).
+LIVETEST PASS: independent energy, exact-ID tree resolution, form/fatigue writes, rejection of stale pointer and unknown ID (mock only).
+=== test_windowfit.py
+WINDOW FIT PASS: shrink/grow, work area cap, position, secondary monitor, DPI and invalid dimensions.
+21 TS/TSX files transpiled without syntax diagnostics; 357 unique dictionary keys with 4 translations. No full Vite build or Windows/live-game test.

@@ -1,0 +1,4 @@
+Executed on Linux:
+python test_runtime_check.py — PASS (mock registry, both registry views, 13 languages,
+installed, absent, invalid version, accept/decline, browser failure)
+python -m py_compile desktop.py runtime_check.py — PASS

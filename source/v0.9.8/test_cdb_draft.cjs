@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');const fs=require('node:fs');const ts=(()=>{try{return require('./ui/node_modules/typescript')}catch{return require('typescript')}})();const vm=require('node:vm');
+const js=ts.transpileModule(fs.readFileSync('ui/src/cdbDraft.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;const context={exports:{}};vm.runInNewContext(js,context);const {patchField,patchStaff,valueOf,countDraft,pushDraft}=context.exports;
+let d={};d=patchField(d,1,7,'a_mountain','85','70',true);d=patchField(d,2,7,'a_mountain','82','72',true);assert.equal(valueOf(d,'a_mountain',1,7),'85');assert.equal(valueOf(d,'a_mountain',2,7),'82');
+d=patchField(d,1,7,'budget','100','50',true);assert.equal(valueOf(d,'budget',2,7),'100');assert.equal(valueOf(d,'budget',2,8),undefined);d=patchField(d,2,7,'budget','50','50',true);assert.equal(valueOf(d,'budget',1,7),undefined);
+d=patchField(d,1,7,'contract_start','2027','2025',true);d=patchField(d,1,7,'contract_end','2030','2026',true);assert.equal(d['rider:1'].values.contract_end,'2030');
+d=patchField(d,1,7,'injury_time','2','5',true);d=patchField(d,1,7,'injury_recover','1','0',true,true);assert.equal(valueOf(d,'injury_time',1,7),undefined);assert.equal(d['rider:1'].bulkHeal,true);
+d=patchField(d,1,7,'injury_time','1','5',true);assert.equal(valueOf(d,'injury_recover',1,7),undefined);
+d=patchStaff(d,7,'coach',1,'wage','900','500');d=patchStaff(d,7,'coach',2,'wage','700','300');assert.equal(d['staff:7:coach:1'].values.wage,'900');assert.equal(d['staff:7:coach:2'].values.wage,'700');
+let h=pushDraft({draft:{},undo:[]},d);assert.equal(countDraft(h.undo[0]),0);assert.equal(countDraft(h.draft),7);
+console.log('DRAFT PASS: rider separation, shared team budget, contract grouping, injury exclusivity, staff separation, undo snapshot');

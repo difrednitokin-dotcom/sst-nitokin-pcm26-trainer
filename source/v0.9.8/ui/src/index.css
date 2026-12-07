@@ -1,0 +1,300 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'Manrope', system-ui, -apple-system, sans-serif;
+    --font-display: 'Manrope', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    overflow: hidden;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Liquid Glass surface architecture */
+.liquid-glass-window {
+  background: rgba(243, 246, 250, 0.82);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  box-shadow:
+    0 24px 60px -12px rgba(15, 23, 42, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.dark .liquid-glass-window {
+  background: rgba(13, 20, 36, 0.78);
+  backdrop-filter: blur(28px) saturate(165%);
+  -webkit-backdrop-filter: blur(28px) saturate(165%);
+  box-shadow:
+    0 28px 70px -14px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.liquid-glass-card {
+  background: rgba(255, 255, 255, 0.64);
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  box-shadow:
+    0 4px 16px -4px rgba(15, 23, 42, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.dark .liquid-glass-card {
+  background: rgba(18, 27, 46, 0.56);
+  backdrop-filter: blur(20px) saturate(170%);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  box-shadow:
+    0 6px 20px -6px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.11);
+}
+
+.liquid-glass-bar {
+  background: rgba(248, 250, 252, 0.74);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.dark .liquid-glass-bar {
+  background: rgba(12, 18, 33, 0.72);
+  backdrop-filter: blur(20px) saturate(155%);
+  -webkit-backdrop-filter: blur(20px) saturate(155%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.liquid-glass-sub {
+  background: rgba(241, 245, 249, 0.68);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.dark .liquid-glass-sub {
+  background: rgba(14, 21, 37, 0.62);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+
+/* Custom ultra-compact desktop scrollbars (no native Windows bulky scrollbars) */
+.desktop-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 116, 139, 0.35) transparent;
+}
+
+.desktop-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.desktop-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.desktop-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+
+.desktop-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
+}
+
+/* Compact range sliders matching desktop trainer feel */
+input[type='range'].trainer-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].trainer-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #2563eb;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  transition: transform 0.12s ease;
+}
+
+input[type='range'].trainer-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type='range'].trainer-range::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #2563eb;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+/* Desktop shell: WebView must never scroll the document itself. */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+.trainer-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.trainer-shell > header {
+  flex: 0 0 auto;
+}
+
+/* Keep all controls reachable with mouse wheel, touch and keyboard, without
+   drawing a native scrollbar along the right edge of the application. */
+.trainer-content {
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.trainer-content::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Only nested lists, CDB picker and expanded logs retain a themed scrollbar. */
+.trainer-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.trainer-scroll::-webkit-scrollbar-button {
+  display: none;
+}
+.trainer-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+.trainer-scroll::-webkit-scrollbar-thumb {
+  min-height: 18px;
+}
+
+/* Intrinsic height is independent of the viewport; the desktop bridge fits it. */
+.trainer-natural {
+  display: flow-root;
+  min-width: 0;
+  width: 100%;
+  flex: none;
+}
+[data-fit-dialog-body] {
+  display: flow-root;
+}
+[data-fit-dialog-body] > * + * {
+  margin-top: 10px;
+}
+
+/* Career status: three equal, centered live metrics. */
+.career-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  padding: 12px 0 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.career-metric {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  padding: 0 5px;
+}
+.career-metric + .career-metric { border-left: 1px solid #e2e8f0; }
+.career-metric-label { font-size: 12px; line-height: 1.35; color: #64748b; overflow-wrap: anywhere; }
+.career-metric-value { font-size: 20px; line-height: 1.2; font-weight: 700; font-variant-numeric: tabular-nums; color: #1e293b; white-space: nowrap; }
+.dark .career-metrics { border-color: #334155; }
+.dark .career-metric + .career-metric { border-color: #334155; }
+.dark .career-metric-label { color: #a6b3c5; }
+.dark .career-metric-value { color: #f1f5f9; }
+
+/* CDB: one session, one compact save toolbar. */
+.cdb-savebar { position: sticky; top: 0; z-index: 20; box-shadow: 0 2px 6px #0000000d; }
+.cdb-savebar button { white-space: normal; }
+
+input,textarea{user-select:text;}
+.trainer-shell{border-radius:0;}
+
+/* Selection uses the same Lucide outline icons as the Gemini reference.
+   The transparent native input keeps label clicks, keyboard and disabled behavior. */
+.gemini-checkbox:has(input:focus-visible) {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+.dark .gemini-checkbox:has(input:focus-visible) {
+  outline-color: #60a5fa;
+}
+.gemini-checkbox:has(input:not(:disabled):not(:checked):hover) svg {
+  color: #2563eb;
+}
+.dark .gemini-checkbox:has(input:not(:disabled):not(:checked):hover) svg {
+  color: #60a5fa;
+}
+
+/* Desktop adaptation of the Gemini reference: the real native window is
+   the card itself, not the mock browser desktop around it. Artwork stays
+   behind controls and never consumes layout height or pointer events. */
+.trainer-shell.liquid-glass-window {
+ position:relative; isolation:isolate; border-radius:0;
+ background: #f3f6fa;
+ box-shadow: inset 0 0 0 1px rgba(255,255,255,.70);
+}
+.dark .trainer-shell.liquid-glass-window {
+ background:#0d1424;
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);
+}
+.trainer-art { position:absolute; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+.trainer-art-image { position:absolute; top:102px; right:0; width:min(100%,420px); height:260px; overflow:hidden; }
+.trainer-art-image::before { content:""; position:absolute; inset:0; background:url('./assets/pcm26-art.jpg') center 56% / cover no-repeat; transform:scale(1.28); transform-origin:65% 55%; opacity:.75; }
+.dark .trainer-art-image::before { opacity:.85; }
+.trainer-art-mask {position:absolute; top:102px; right:0; width:min(100%,420px);height:260px; background:linear-gradient(to right,#f3f6fa,rgba(243,246,250,.55) 50%,transparent),linear-gradient(to top,#f3f6fa,rgba(243,246,250,.30) 50%,transparent),linear-gradient(to bottom,rgba(243,246,250,.9),transparent 32px); }
+.dark .trainer-art-mask {background:linear-gradient(to right,#0d1424,rgba(13,20,36,.55) 50%,transparent),linear-gradient(to top,#0d1424,rgba(13,20,36,.30) 50%,transparent),linear-gradient(to bottom,rgba(13,20,36,.9),transparent 32px); }
+.trainer-shell > .trainer-content, .trainer-shell > .trainer-bottom {position:relative;z-index:10;}
+.trainer-shell > header {position:relative;z-index:30;}
+.trainer-compact .trainer-art {display:none;}
+.trainer-dialog {background:#f8fafc!important;backdrop-filter:none!important;}
+.dark .trainer-dialog {background:#141e30!important;}
+.trainer-nav {position:relative;z-index:1;}
+/* Keep the reference's fine borders without compromising keyboard focus. */
+.trainer-shell :is(button,input,select,a):focus-visible {outline:2px solid #60a5fa;outline-offset:2px;}
+@media (prefers-reduced-motion:reduce) {.trainer-shell *, .trainer-shell *::before {transition-duration:0s!important;animation-duration:0s!important;}}
