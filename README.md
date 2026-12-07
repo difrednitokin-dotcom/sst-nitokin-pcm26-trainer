@@ -1,8 +1,8 @@
 # SST Ξ NITOKIN — PCM 26 Trainer & Career Editor
 
-**Public Beta v0.9.4 · Windows 10/11 x64 · Single-player only**
+**Public Beta v0.9.8 · Windows 10/11 x64 · Single-player only**
 
-[![Version](https://img.shields.io/badge/Version-v0.9.4_Beta-3b82f6)](../../releases)
+[![Version](https://img.shields.io/badge/Version-v0.9.8_Beta-3b82f6)](../../releases)
 ![Platform](https://img.shields.io/badge/Windows-x64-64748b)
 ![Languages](https://img.shields.io/badge/Languages-13-3b82f6)
 
@@ -10,27 +10,29 @@
 
 Independent companion tool for Pro Cycling Manager 26 with live race energy controls, career condition management and an offline CDB save editor.
 
-## v0.9.8 Liquid Glass — in preparation / готовится
+## v0.9.8 Liquid Glass — Public Beta / опубликовано
 
-The new source snapshot includes the Liquid Glass interface, a yellow-stripes application icon, updated team-career and CDB editor layouts, and compact controls. Existing game logic is retained. The Windows build and in-game validation of this interface are still pending; the downloadable executable below remains the previously published beta. No v0.9.8 executable is available in Releases yet.
+Published on December 7, 2026: Liquid Glass UI, yellow-stripes icon, compact controls and updated team-career and CDB editor layouts. The Windows executable and source archive with build scripts are available. Full in-game validation of this beta is not independently confirmed.
 
-Новый дизайн Liquid Glass, фирменная иконка из двух жёлтых полос, компактные элементы интерфейса и обновлённое оформление командной карьеры и CDB. Игровое ядро сохранено. Исходники подготовлены к публикации; сборка Windows и проверка нового интерфейса в игре ещё не завершены. Ссылки на ранее опубликованный EXE пока не меняются.
+Новый дизайн Liquid Glass, фирменная иконка, компактные элементы интерфейса и обновлённое оформление командной карьеры и CDB. EXE и исходники со сборщиком опубликованы. Полная проверка всех игровых функций этой бета-версии не подтверждена.
+
+[Download EXE / Скачать EXE](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-trainer/releases/download/v0.9.8/SST_NITOKIN_PCM26_Trainer.exe) · [Source & build scripts / Исходники и сборщик](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-trainer/releases/download/v0.9.8/sst-nitokin-pcm26-trainer-v0.9.8-SOURCE.zip) · [Release](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-trainer/releases/tag/v0.9.8)
 
 ## v0.9.5 Multi-Version Preview — Patch 8
 
-A new compatibility profile for **1.12.0.706 (Build 26869579)** has been prepared; the previous profile and v0.9.4 team-career features are retained. The profile can also recognize identical code/layout despite metadata changes. Unknown changed code remains read-only. The new build has passed static adaptation checks, but in-game testing and Windows packaging are still pending.
+A new compatibility profile for **1.12.0.706 (Build 26869579)** has been prepared; the previous profile and v0.9.4 team-career features are retained. The profile can also recognize identical code/layout despite metadata changes. Unknown changed code remains read-only. This compatibility profile was prepared and statically checked; full in-game validation is not confirmed.
 
-**Download status:** v0.9.5 is not yet available as a Windows executable in Releases. The currently published asset belongs to tag v0.9.4 and does not support Patch 8.
+**Download status:** v0.9.5 is available as a historical release; v0.9.8 is the current public beta.
 
 ### Обновление v0.9.5
 
-Подготовлена поддержка Patch 8 (1.12.0.706 / 26869579), сохранён прежний профиль и функции командной карьеры v0.9.4. Неизвестный изменённый код допускает диагностику без записи. Статическая адаптация не заменяет проверку в игре; Windows EXE ещё не собран и не опубликован. Для Patch 8 дождитесь отдельного Preview-релиза.
+Подготовлена поддержка Patch 8 (1.12.0.706 / 26869579), сохранён прежний профиль и функции командной карьеры v0.9.4. Неизвестный изменённый код допускает диагностику без записи. Статическая адаптация не заменяет проверку в игре. Актуальная бета-версия — v0.9.8.
 
 [Changelog / История изменений](CHANGELOG.md)
 
 ## Download
 
-Open [Releases](../../releases) and select the beta release. Download **PCM26_Trainer.exe** from Assets from the v0.9.4 release. Python, Node.js and Cheat Engine are not required by the packaged EXE. Microsoft Edge WebView2 Runtime is required; the app checks for it at startup and offers the official Microsoft download page if missing.
+Open [Releases](../../releases) and select the beta release. Download **SST_NITOKIN_PCM26_Trainer.exe** from the [v0.9.8 release](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-trainer/releases/tag/v0.9.8). Python, Node.js and Cheat Engine are not required by the packaged EXE. Microsoft Edge WebView2 Runtime is required; the app checks for it at startup and offers the official Microsoft download page if missing.
 
 ## Features
 
@@ -56,8 +58,8 @@ Open [Releases](../../releases) and select the beta release. Download **PCM26_Tr
 
 | Item | Details |
 | --- | --- |
-| Game version | 1.11.3.694 |
-| Game build | 26323369 |
+| Game version | 1.11.3.694; 1.12.0.706 (Patch 8 profile, experimental) |
+| Game build | 26323369; 26869579 (experimental) |
 | OS | Windows 10 / 11 x64 |
 | Runtime | Microsoft Edge WebView2 |
 | Release status | Public Beta |
@@ -85,34 +87,34 @@ Russian, English, Ukrainian, German, Spanish, Italian, Polish, Danish, Norwegian
 
 ### Запуск
 
-1. Скачайте **PCM26_Trainer.exe** из [Releases](../../releases) из релиза v0.9.4.
+1. Скачайте **SST_NITOKIN_PCM26_Trainer.exe** из [релиза v0.9.8](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-trainer/releases/tag/v0.9.8).
 2. Запустите трейнер и игру в одиночном режиме.
 3. Дождитесь проверки совместимости, выберите режим и включите нужные функции.
 4. При необходимости подтвердите гонщика или состав команды. Для командной карьеры требуется актуальный CDB для определения состава.
 5. Для редактирования CDB сохраните карьеру, полностью закройте игру, откройте сохранение во вкладке «Гонщик» или «Команда», внесите изменения и сохраните новую копию. Загрузите её в игре.
 
-Поддерживаемая сборка: **1.11.3.694 / 26323369**. Только одиночная игра. Командные и некоторые функции CDB экспериментальные. WebView2 обязателен; при его отсутствии приложение предложит официальный сайт Microsoft. Не отключайте системную защиту. Программа не имеет цифровой подписи; проверяйте происхождение файла и контрольную сумму.
+Профили совместимости: **1.11.3.694 / 26323369** и **1.12.0.706 / 26869579** (экспериментальный профиль Patch 8). Только одиночная игра. Командные и некоторые функции CDB экспериментальные. WebView2 обязателен; при его отсутствии приложение предложит официальный сайт Microsoft. Не отключайте системную защиту. Программа не имеет цифровой подписи; проверяйте происхождение файла и контрольную сумму.
 
 ## File verification / Проверка файла
 
-SHA-256 of the supplied Windows x64 executable (19,985,284 bytes):
+SHA-256 of the supplied Windows x64 executable (19,949,295 bytes):
 
 ```text
-695bc119e4bf2fdbb561e94355bf85865aba2af8eaa366a2b2fcd9b964190e50
+9f1f99772786bea81195f456b1f53c71ac7b1294458f00193d85d911be233795
 ```
 
 ```powershell
-Get-FileHash .\PCM26_Trainer.exe -Algorithm SHA256
+Get-FileHash .\SST_NITOKIN_PCM26_Trainer.exe -Algorithm SHA256
 ```
 
-See [SHA256SUMS.txt](SHA256SUMS.txt). A matching checksum verifies file identity, not antivirus safety.
+The executable SHA-256 above is the digest reported by GitHub Releases. A matching checksum verifies file identity, not antivirus safety.
 
 ## Feedback / Обратная связь
 
 Use [Issues](../../issues) to report problems. Include trainer version, game build, mode, steps to reproduce and relevant logs. Remove personal paths and save files from public reports.
 
-## Related project / Русификатор
+## Related projects / Другие проекты
 
-[PCM 26 Russian Localization](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian)
+[PCM 26 Russian Localization](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-russian) · [Race Modifier](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-race-modifier) · [Russian Flag Fix](https://github.com/difrednitokin-dotcom/sst-nitokin-pcm26-flag-fix) · [PCM Hub](https://difrednitokin-dotcom.github.io/nitokin-pcm26/)
 
 Unofficial project by SST Ξ NITOKIN; not affiliated with Cyanide Studio or NACON.
